@@ -1,0 +1,26 @@
+{
+  "name": "com.gdf.object-pool",
+  "version": "1.0.0",
+  "displayName": "GDF Object Pool",
+  "description": "Prefab pools for Unity: typed spawn arguments without boxing, three overflow modes (recycle the oldest, grow, fixed), warm-up with a per-frame budget, prefabs from Addressables, statistics, and spawn and despawn without allocation once warm.",
+  "unity": "6000.0",
+  "author": {
+    "name": "GDF"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexPyriel/ObjectPool.git"
+  },
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.0",
+    "com.gdf.addressable-asset-loader": "3.0.1",
+    "com.unity.addressables": "2.8.1"
+  },
+  "keywords": [
+    "pool",
+    "pooling",
+    "spawn",
+    "addressables",
+    "performance"
+  ]
+}

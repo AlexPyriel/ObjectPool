@@ -1,0 +1,19 @@
+{
+    "name": "GDF.ObjectPool.Installers.VContainer",
+    "rootNamespace": "GDF.ObjectPool.Installers.VContainer",
+    "references": [
+        "GDF.ObjectPool",
+        "VContainer"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "OBJECT_POOL_VCONTAINER" ],
+    "versionDefines": [
+        { "name": "jp.hadashikick.vcontainer", "expression": "", "define": "OBJECT_POOL_VCONTAINER" }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "GDF.ObjectPool.Tests.Support",
+    "rootNamespace": "",
+    "references": [
+        "GDF.ObjectPool"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [ "UNITY_INCLUDE_TESTS" ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
